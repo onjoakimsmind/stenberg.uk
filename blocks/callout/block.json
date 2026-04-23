@@ -1,0 +1,1 @@
+{"$schema":"../../resources/schemas/block.schema.json","label":"Callout","description":"Highlighted notice or alert box","group":"components","icon":"AlertCircle","source":"core"}
